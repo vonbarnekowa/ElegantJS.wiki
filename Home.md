@@ -1,4 +1,4 @@
-# Welcome to the elegantShareJS wiki!
+# Welcome to the ShareJS wiki!
 
 # Requirements
 ```html
