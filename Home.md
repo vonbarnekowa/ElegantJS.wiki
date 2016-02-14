@@ -1,5 +1,7 @@
 # Welcome to the ShareJS wiki!
 
+Hi, thanks for using ShareJS. If you use that plugin on your site. Please send me a small [email](mailto:alec@alecvonbarnekow.com) :) thank you
+
 # Requirements
 ```html
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
