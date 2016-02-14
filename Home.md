@@ -59,3 +59,8 @@ $(document).ready(function() {
         });
 });
 ```
+
+# implemented socials networks
+
+``` javascript
+var socials = ['facebook', 'twitter', 'linkedin', 'github', 'vk', 'mail', 'website', 'instagram', 'flickr', 'googleplus', 'youtube']; // more will come soon
