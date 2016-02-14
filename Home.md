@@ -47,7 +47,7 @@ $(document).ready(function() {
             
             //social
             facebook: {
-                id: 'alec.vonbarnekow'},
+                id: 'alec.vonbarnekow'}, // just id is required for initialisation
                 
             twitter: { //all social parameters
                 id: 'fralec_', //id for the social network
