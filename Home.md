@@ -2,7 +2,7 @@
 
 Hi, thanks for using ShareJS. If you use that plugin on your site. Please send me a small [email](mailto:alec@alecvonbarnekow.com) :) thank you
 
-[demo](http://codepen.io/fralec/pen/KVEKpK)
+[demo](http://codepen.io/fralec/pen/xZBKzO)
 # Requirements
 ```html
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
