@@ -1,6 +1,6 @@
 # Welcome to the ElegantJS wiki!
 
-Hi, thanks for using ShareJS. If you use that plugin on your site. Please send me a small [email](mailto:alec@alecvonbarnekow.com) :) thank you
+Hi, thanks for using ElegantJS. If you use that plugin on your site. Please send me a small [email](mailto:alec@alecvonbarnekow.com) :) thank you
 
 [demo](http://codepen.io/fralec/pen/xZBKzO)
 # Requirements
@@ -22,7 +22,6 @@ $(document).ready(function() {
     $().elegant();
 });
 ```
-More complex initialization
 A more complex initialization with all options set could look like this:
 ```javascript
 $(document).ready(function() {
