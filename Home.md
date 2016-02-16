@@ -67,3 +67,7 @@ $(document).ready(function() {
 
 ``` javascript
 var socials = ['facebook', 'twitter', 'linkedin', 'github', 'vk', 'mail', 'website', 'instagram', 'flickr', 'googleplus', 'youtube']; // more will come soon
+
+# Changelog
+
+[v0.1 pre-release](https://jsfiddle.net/fralec/7Lsbuvw3/)
