@@ -71,5 +71,5 @@ var socials = ['facebook', 'twitter', 'linkedin', 'github', 'vk', 'mail', 'websi
 
 # Changelog
 
-[v0.1](https://jsfiddle.net/fralec/7Lsbuvw3/)
-[v0.2](http://codepen.io/fralec/pen/xZBKzO)
+* [v0.1](https://jsfiddle.net/fralec/7Lsbuvw3/)
+* [v0.2](http://codepen.io/fralec/pen/xZBKzO)
