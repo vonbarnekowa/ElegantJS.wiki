@@ -1,4 +1,4 @@
-# Welcome to the ShareJS wiki!
+# Welcome to the ElegantJS wiki!
 
 Hi, thanks for using ShareJS. If you use that plugin on your site. Please send me a small [email](mailto:alec@alecvonbarnekow.com) :) thank you
 
@@ -66,7 +66,7 @@ $(document).ready(function() {
 # Implemented socials networks
 
 ``` javascript
-var socials = ['facebook', 'twitter', 'linkedin', 'github', 'vk', 'mail', 'website', 'instagram', 'flickr', 'googleplus', 'youtube']; // more will come soon
+var socials = ["facebook", "twitter", "linkedin", "github", "vk", "mail", "website", "instagram", "flickr", "googleplus", "youtube", "pinterest", "skype", "jsfindle", "git", "vine", "tel", "vimeo", "wordpress", "soundcloud", "steam", "codepen", "bitcoin", "paypal", "joomla", "behance", "bitbucket", "spotify", "trello", "twitch"];
 ````
 
 # Changelog
