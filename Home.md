@@ -1,6 +1,6 @@
 # Welcome to the ElegantJS wiki!
 
-Hi, thanks for using ElegantJS. If you use that plugin on your site. Please send me a small [email](mailto:alec@alecvonbarnekow.com) :) thank you
+Hi, thanks for using ElegantJS.
 
 [demo](http://codepen.io/fralec/pen/xZBKzO)
 # Requirements
@@ -16,7 +16,7 @@ Hi, thanks for using ElegantJS. If you use that plugin on your site. Please send
 
 # Getting started
 Simple initialization
-All you need to do is call the plugin inside a $(document).ready function:
+All you need to do is call the plugin inside a `$(document).ready?` function:
 ```javascript
 $(document).ready(function() {
     $().elegant();
